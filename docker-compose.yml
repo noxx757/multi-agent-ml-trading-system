@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  trading-bot:
+    build: .
+    image: multi-agent-ml-trading-system:latest
+    container_name: multi_agent_trading_system
+    env_file:
+      - .env
+    volumes:
+      # Bind mount the current directory for live logs, DB persistent storage, and easy local dev
+      - ./:/app
+    restart: unless-stopped

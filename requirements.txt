@@ -1,0 +1,27 @@
+# Core data processing and analysis
+numpy>=1.22.0
+pandas>=1.4.0
+
+# Machine learning model inference
+xgboost>=1.6.0
+
+# Exchange connectivity
+ccxt>=4.0.0
+
+# News fetching & utility
+requests>=2.28.0
+python-dotenv>=1.0.0
+
+# Generative AI / Sentiment scoring
+google-generativeai>=0.3.0
+google-genai>=0.1.0
+
+# Interactive demo and validation
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Vector database and RAG
+chromadb>=0.4.0
+
+# Unit testing
+pytest>=7.0.0
